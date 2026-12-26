@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tgly",
+  "version": "1.0.0",
+  "description": "Create short links with if/else redirect rules, test them and read click analytics on tgly.link.",
+  "author": {
+    "name": "Codioo",
+    "url": "https://codioo.com"
+  },
+  "homepage": "https://tgly.link",
+  "license": "MIT",
+  "keywords": [
+    "short links",
+    "url shortener",
+    "redirect rules",
+    "click analytics"
+  ]
+}

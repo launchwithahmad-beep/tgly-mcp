@@ -1,0 +1,10 @@
+{
+  "name": "tgly",
+  "version": "1.0.0",
+  "description": "Create short links with if/else redirect rules, test them and read click analytics on tgly.link.",
+  "mcpServers": {
+    "tgly": {
+      "httpUrl": "https://tgly.link/api/mcp"
+    }
+  }
+}
