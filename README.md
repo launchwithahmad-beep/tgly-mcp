@@ -6,6 +6,8 @@ This repository holds the plugin manifests only. The server is hosted at `https:
 
 ## Connect
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=tgly&config=%7B%22url%22%3A%22https%3A%2F%2Ftgly.link%2Fapi%2Fmcp%22%7D)
+
 Add `https://tgly.link/api/mcp` as a remote MCP server. Your app opens a tgly.link sign in page; press **Allow**. No API key is needed. [Create an account](https://tgly.link/signup/) first.
 
 ```json
